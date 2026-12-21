@@ -8,7 +8,7 @@
 
 把本地藏书和连载放在同一个书架上。下次打开，点「继续阅读」就能回到上次读到的地方。
 
-**[下载 v0.1.1 安装包 · Windows x64](https://github.com/opsjc/Qiye/releases/download/v0.1.1/Qiye-0.1.1-x64-Secure-Setup.exe)**　 · 　[最新版本](https://github.com/opsjc/Qiye/releases/latest)　 · 　[反馈问题](https://github.com/opsjc/Qiye/issues)
+**[下载 v0.1.2 安装包 · Windows x64](https://github.com/opsjc/Qiye/releases/download/v0.1.2/Qiye-0.1.2-x64-Secure-Setup.exe)**　 · 　[最新版本](https://github.com/opsjc/Qiye/releases/latest)　 · 　[反馈问题](https://github.com/opsjc/Qiye/issues)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ## 第一次使用
 
-下载并运行 `Qiye-0.1.1-x64-Secure-Setup.exe`，按中文向导安装。安装包尚未进行 Windows 代码签名，系统可能提示「未知发布者」。请从本仓库的 [Releases](https://github.com/opsjc/Qiye/releases) 下载安装包。
+下载并运行 `Qiye-0.1.2-x64-Secure-Setup.exe`，按中文向导安装。安装包尚未进行 Windows 代码签名，系统可能提示「未知发布者」。请从本仓库的 [Releases](https://github.com/opsjc/Qiye/releases) 下载安装包。
 
 **想先看看阅读效果？** 在空书架点击 **试读内置短篇**，即可打开《开卷有光》。无需导入书源。
 
@@ -57,9 +57,11 @@
 
 **升级前**，在 **设置与备份** 中导出完整备份，并保留原始书籍文件。书库、进度和书签保存在本机。完整备份包含书源及已缓存的内容，请妥善保管。
 
-**检查更新**，打开 **设置与备份 → 关于 Qiye → 检查更新**。只有点击后才会查询 GitHub 正式版。下载新版后，完全退出 Qiye（包括系统托盘中的进程），再运行安装程序。
+**从 v0.1 或 v0.1.1 升级**，请先下载上方安装包，完全退出 Qiye（包括系统托盘中的进程），再运行安装程序。
 
-[v0.1.1 更新说明](https://github.com/opsjc/Qiye/releases/tag/v0.1.1) · 本版修复了弹窗位置偏移和部分书源正文不完整的问题。联网打开封面墙时，还会自动补取缺失的网络小说封面，保留手动设置的封面。
+**从 v0.1.2 起**，启动时会在后台检查新版本。你也可以打开 **设置与备份 → 关于 Qiye → 检查更新**。发现新版后，可先查看更新说明，再选择「稍后再说」或「立即更新」。Windows x64 安装版支持在应用内下载，下载期间可以取消。校验通过后，Qiye 会保存阅读进度、备份书库数据库，随后安装并重启。
+
+[v0.1.2 更新说明](https://github.com/opsjc/Qiye/releases/tag/v0.1.2) · 新增启动更新提醒和应用内升级，支持查看更新说明、取消下载和安装前备份。
 
 ## 常见问题
 
