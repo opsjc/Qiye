@@ -6,7 +6,7 @@
 
 把本地藏书和连载小说放在同一个书架上，下次打开，从上次读到的那一段继续。
 
-**[下载 Qiye v0.1 · Windows x64](https://github.com/opsjc/Qiye/releases/download/v0.1/Qiye-0.1-x64-Secure-Setup.exe)**　·　[最新版本](https://github.com/opsjc/Qiye/releases/latest)　·　[反馈问题](https://github.com/opsjc/Qiye/issues)
+**[下载 Qiye v0.1.1 · Windows x64](https://github.com/opsjc/Qiye/releases/download/v0.1.1/Qiye-0.1.1-x64-Secure-Setup.exe)**　·　[最新版本](https://github.com/opsjc/Qiye/releases/latest)　·　[反馈问题](https://github.com/opsjc/Qiye/issues)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ## 打开第一本书
 
-下载并运行 `Qiye-0.1-x64-Secure-Setup.exe`，按中文向导完成安装。第一次打开时，可以在空书架上点击 **试读内置短篇**，先读一读《开卷有光》。
+下载并运行 `Qiye-0.1.1-x64-Secure-Setup.exe`，按中文向导完成安装。第一次打开时，可以在空书架上点击 **试读内置短篇**，先读一读《开卷有光》。
 
 **读本地书**　把 TXT 或 EPUB 文件拖进窗口。拖入一本会直接打开，同时拖入多本会批量加入书架。本地阅读无需联网。
 
